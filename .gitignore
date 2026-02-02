@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+bin/
+downloads.sqlite
+*.part
+*.ytdl
+
+out/
+dist/
+build/
