@@ -2,18 +2,16 @@
 
 YouTube single URL болон playlist URL-ээс audio/video татах нэг файлын хэрэгсэл.
 
-Энэ төсөл нь:
-- GUI (Tkinter) болон CLI-г нэг хөдөлгүүрээр ажиллуулна
+Энэ :
+- GUI (Tkinter) болон CLI-г нэг дор
 - downloads.sqlite ашиглан video_id-оор өмнө татсаныг алгасна
-- Windows дээр ffmpeg байхгүй бол bin/ руу автоматаар татаж задлана
-- yt-dlp module байхгүй бол pip install -U yt-dlp гэж автоматаар суулгана
-
-Анхаарах: Хэрэглээ нь тухайн платформын нөхцөл болон зохиогчийн эрхтэй холбоотой байж болно.
+- Windows дээр ffmpeg байхгүй бол bin/ татаж задлана
+- yt-dlp module байхгүй бол pip install -U yt-dlp суулгана
 
 ## Feature
 
-- URL автоматаар танина: single эсвэл playlist
-- Mark/Select дээр mass download (GUI)
+- URL автоматаар таних: single эсвэл playlist
+- Mark/Select дээр mass download  зөвхөн (GUI) дээр шүү
 - CLI дээр --all эсвэл --range 1-50 гэж сонгож татна
 - Audio:
   - AAC 256 (M4A) (default)
@@ -21,19 +19,19 @@ YouTube single URL болон playlist URL-ээс audio/video татах нэг 
 - Video:
   - MP4 merge
   - Video quality: best, 1080, 720, 480, 360
-- Filename цэвэрлэлт:
-  - OST, underscore, хашилт устгана
-  - (), [], {}, 【】 доторх текстийг арилгана
-  - Windows-д хориотой тэмдэгтийг _ болгоно
-  - Давхардвал (2), (3) гэж автоматаар нэмнэ
-- Metadata (audio дээр): artist, album, year, track (боломжтой үед)
+- Filename цэвэрлэгч ажилд авсан:
+  - OST, underscore, хашилт устгах
+  - (), [], {}, 【】 доторх текстийг арилгах
+  - Windows-д хориотой тэмдэгтийг _ болгох
+  - Давхардвал (2), (3) гэж нэмнэх цөөн нөхцөлд биелдэг шүү
+- Metadata (audio дээр): artist, album, year, track 
 
 ## Requirements
 
 - Python 3.10+
 - ffmpeg
-  - Windows: автоматаар татаж задлана (bin/ дотор)
-  - Linux: package manager-ээр суулгана
+  - Windows: bin/
+  - Linux: package manager-ээр суулгах
 - deno 
 
 Deno шалгах:
